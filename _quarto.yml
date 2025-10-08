@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  site-url: "https://example.com"
+  site-url: "https://ellakaye.github.io/multilingual_website"
   title: "multilingual_website"
   navbar:
     left:

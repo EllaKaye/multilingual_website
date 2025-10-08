@@ -1,1 +1,1 @@
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://ellakaye.github.io/multilingual_website/sitemap.xml
