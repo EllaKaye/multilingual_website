@@ -1,1 +1,1 @@
-Sitemap: https://ellakaye.github.io/multilingual_website/es/sitemap.xml
+Sitemap: https://ellakaye.github.io/multilingual_website/sitemap.xml
