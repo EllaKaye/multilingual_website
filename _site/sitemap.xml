@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ellakaye.github.io/multilingual_website/es/about.html</loc>
-    <lastmod>2025-10-08T17:06:56.820Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ellakaye.github.io/multilingual_website/es/index.html</loc>
-    <lastmod>2025-10-08T17:06:56.821Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ellakaye.github.io/multilingual_website/fr/about.html</loc>
-    <lastmod>2025-10-08T17:06:58.695Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ellakaye.github.io/multilingual_website/fr/index.html</loc>
-    <lastmod>2025-10-08T17:06:58.696Z</lastmod>
+    <loc>https://ellakaye.github.io/multilingual_website/index.es.html</loc>
+    <lastmod>2025-10-09T16:26:28.869Z</lastmod>
   </url>
   <url>
     <loc>https://ellakaye.github.io/multilingual_website/about.html</loc>
-    <lastmod>2025-10-08T17:06:54.979Z</lastmod>
+    <lastmod>2025-10-09T16:26:28.869Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ellakaye.github.io/multilingual_website/about.es.html</loc>
+    <lastmod>2025-10-09T16:26:28.869Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ellakaye.github.io/multilingual_website/index.fr.html</loc>
+    <lastmod>2025-10-09T16:26:28.869Z</lastmod>
   </url>
   <url>
     <loc>https://ellakaye.github.io/multilingual_website/index.html</loc>
-    <lastmod>2025-10-08T17:06:54.980Z</lastmod>
+    <lastmod>2025-10-09T16:26:28.870Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ellakaye.github.io/multilingual_website/about.fr.html</loc>
+    <lastmod>2025-10-09T16:26:28.869Z</lastmod>
   </url>
 </urlset>
